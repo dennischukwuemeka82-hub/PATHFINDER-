@@ -1,0 +1,20 @@
+PATHFINDER — ALL COMPLETED WORK PACKAGE
+Build date: 27 December 2026
+
+This archive consolidates the PATHFINDER project deliverables available in the working project files at the time of packaging. It is broader than the membership-only archive.
+
+CONTENTS
+01_Web_PWA/Global_Directory_Expanded_Platform.zip — expanded PATHFINDER web/PWA package with global directory. Treat this as the primary web/PWA package.
+01_Web_PWA/Community_Expanded_Platform_Alternative.zip — alternate expanded platform package with community feature set.
+02_Backend/Latest_Membership_Workflow_v0_3.zip — latest membership workflow package (v0.3), including membership-related backend migrations and workflow implementation.
+02_Backend/Previous_Backend_Implementation_v0_2.zip — earlier backend implementation retained for reference.
+03_Engineering/Database_API_Engineering_Spec_v1.zip — database schema, OpenAPI specification, developer backlog and engineering notes.
+04_Demos/Membership_Journey_Demo.html — standalone membership journey demonstration.
+04_Demos/Latest_Interface_Source_index.html — standalone latest interface source file supplied in the project workspace.
+
+IMPORTANT
+These are packaged project artifacts, not proof of a live production deployment. Hosting, production database provisioning, payment-provider credentials/webhooks, WhatsApp provider credentials, security review, end-to-end testing and app-store publication remain environment-dependent release tasks unless separately completed.
+
+Suggested starting point: open the global-directory platform ZIP's README, then review the v0.3 backend README and the engineering specification README.
+
+Admin dashboard update: see 02_Backend/PATHFINDER_Backend_v0_3/docs/ADMIN_DASHBOARD_BACKEND_CONNECTION_AND_TESTING.md for live database changes, secure environment requirements, test evidence and current blockers.

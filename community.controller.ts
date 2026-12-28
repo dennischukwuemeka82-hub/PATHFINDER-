@@ -1,0 +1,2 @@
+import { Controller, Get } from '@nestjs/common';
+@Controller('community') export class CommunityController { @Get('categories') categories(){return [{key:'marriage_family',name:'Marriage, Relationships and Family'},{key:'mental_wellbeing',name:'Mental Health and Emotional Wellbeing'},{key:'students_career',name:'Students, Education and Career'},{key:'recovery',name:'Addiction Prevention and Recovery'},{key:'personal_growth',name:'Personal Growth and Social Development'}];} }
