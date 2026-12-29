@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pathfinder-living-compass-v4';
+const CACHE_NAME = 'pathfinder-living-compass-v5';
 const APP_SHELL = [
   './',
   './index.html',
